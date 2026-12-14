@@ -1,4 +1,4 @@
-# Подключение GigaChat 4 к OpenCode Desktop
+# 1. Подключение GigaChat 4 к OpenCode Desktop
 
 ## 1. Получить API-ключ
 
