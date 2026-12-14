@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "calculate": {
+        "command": "/Users/admin/Desktop/работа/open-code-harness/.venv/bin/python",
+        "args": [
+          "/Users/admin/Desktop/работа/open-code-harness/mcp_server/calculate_server.py"
+        ]
+      }
+    }
+  }
+}
