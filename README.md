@@ -1,29 +1,12 @@
 # OpenCode Harness
 
-Пример запроса к модели GigaChat через Cloud.ru Foundation Models с помощью библиотеки OpenAI для Python.
+Репозиторий содержит инструкции по подключению GigaChat 4 через Cloud.ru к OpenCode Desktop и пример локального запроса к модели.
 
-## Запуск на macOS
+## Файлы
 
-В терминале из папки проекта создайте виртуальное окружение и установите зависимости:
+- [INSTRUCTION.md](INSTRUCTION.md) — подключение GigaChat 4 к OpenCode Desktop.
+- [TEST_OPEN_CODE.md](TEST_OPEN_CODE.md) — локальное тестирование через Python или curl.
+- [test.py](test.py) — пример запроса к API Cloud.ru на Python.
+- `.gitignore` — исключает локальный файл с ключом `.env` и виртуальное окружение `.venv` из Git.
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install openai python-dotenv
-```
-
-Создайте рядом с `test.py` файл `.env` и добавьте в него ключ Cloud.ru:
-
-```env
-API_KEY=ваш_ключ
-```
-
-Запустите пример:
-
-```bash
-python test.py
-```
-
-При следующем запуске достаточно активировать окружение командой `source .venv/bin/activate` и снова выполнить `python test.py`. Скрипт отправляет запрос к модели `GigaChat/GigaChat-4-708B-A41` и выводит ответ. Для запроса необходим доступ к API Cloud.ru; его использование может быть платным.
-
-Файл `.env` содержит секрет и исключён из отслеживания Git.
+Для запросов нужен API-ключ Cloud.ru с доступом к модели. Использование API может быть платным.
