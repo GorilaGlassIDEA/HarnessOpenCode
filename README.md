@@ -1,11 +1,7 @@
-# OpenCode Harness
+# Практика: GigaChat и OpenCode
 
-Репозиторий содержит инструкции по подключению GigaChat 4 через Cloud.ru к OpenCode Desktop и пример локального запроса к модели.
-
-## Файлы
-
-- [INSTRUCTION.md](INSTRUCTION.md) — подключение GigaChat 4 к OpenCode Desktop.
-- [TEST_OPEN_CODE.md](TEST_OPEN_CODE.md) — локальное тестирование через Python или curl.
-- [test.py](test.py) — пример запроса к API Cloud.ru на Python.
-
-Для запросов нужен API-ключ Cloud.ru с доступом к модели.
+1. Подключение GigaChat 4 через Cloud.ru к OpenCode Desktop: [INSTRUCTION.md](INSTRUCTION.md).
+2. Проверка работы модели: [TEST_OPEN_CODE.md](TEST_OPEN_CODE.md).
+3. Использование агентного режима через обычную LLM
+4. Создание и проверка собственного скилла: [SKILLS.md](SKILLS.md).
+5. Создание tool
