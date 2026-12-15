@@ -1,4 +1,4 @@
-# 0. Порядок практики: GigaChat и OpenCode
+# 0. Агент = GigaChat+OpenCode
 
 1. Подключение GigaChat 4 через Cloud.ru к OpenCode Desktop: [INSTRUCTION.md](INSTRUCTION.md).
 2. Проверка работы модели: [TEST_OPEN_CODE.md](TEST_OPEN_CODE.md).
